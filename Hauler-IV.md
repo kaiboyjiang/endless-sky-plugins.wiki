@@ -1,9 +1,5 @@
-# Hauler IV
-
-![Hauler IV thumbnail](https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/refs/heads/main/myplugins/KGS/images/thumbnail/kgs_hauler_iv.png)
-
 <table>
-	<tr> <td> <img src="https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/refs/heads/main/myplugins/KGS/images/thumbnail/kgs_hauler_iv.png" alt="Hauler IV thumbnail"> </td> </tr>
+	<tr> <td colspan="2"> <img src="https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/refs/heads/main/myplugins/KGS/images/thumbnail/kgs_hauler_iv%402x.png" alt="Hauler IV thumbnail"> </td> </tr>
   <tr> <td> Class            </td> <td> Heavy Freighter </td> </tr>
   <tr> <td> Hull Cost        </td> <td> 4190000         </td> </tr>
   <tr> <td> Shields          </td> <td> 3700            </td> </tr>
@@ -18,4 +14,6 @@
   <tr> <td> Outfit Space     </td> <td> 350             </td> </tr>
   <tr> <td> Weapon Capacity  </td> <td> 350             </td> </tr>
   <tr> <td> Engine Capacity  </td> <td> 80              </td> </tr>
+  <tr> <td> Gun Ports        </td> <td> 2               </td> </tr>
+  <tr> <td> Turret Mounts    </td> <td> 4               </td> </tr>
 </table>
