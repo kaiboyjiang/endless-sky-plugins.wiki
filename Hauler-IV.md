@@ -17,3 +17,13 @@
   <tr> <td> Gun Ports        </td> <td> 2               </td> </tr>
   <tr> <td> Turret Mounts    </td> <td> 4               </td> </tr>
 </table>
+
+Although the Hauler, Hauler II, and Hauler III are more popular, the Hauler IV is still used by many, for its low price, durable hull, and excellent cargo space. It is, however, very slow.
+
+## Location
+
+The Hauler IV is availble wherever the Hauler III is sold.
+
+## Trivia
+
+The Hauler IV was the first ship I ever made for KGS. Initial versions were made when I was not very good at using the GIMP, and thus, they had ghost pixels and weird-looking artifacts. Later versions (v2.0.0+) fixed this issue.
