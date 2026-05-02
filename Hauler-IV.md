@@ -12,7 +12,7 @@
   <tr> <td> Fuel Capacity    </td> <td> 400             </td> </tr>
   <tr> <td> Cargo Space      </td> <td> 520             </td> </tr>
   <tr> <td> Outfit Space     </td> <td> 350             </td> </tr>
-  <tr> <td> Weapon Capacity  </td> <td> 350             </td> </tr>
+  <tr> <td> Weapon Capacity  </td> <td> 140             </td> </tr>
   <tr> <td> Engine Capacity  </td> <td> 80              </td> </tr>
   <tr> <td> Gun Ports        </td> <td> 2               </td> </tr>
   <tr> <td> Turret Mounts    </td> <td> 4               </td> </tr>
