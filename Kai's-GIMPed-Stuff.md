@@ -6,3 +6,5 @@ Welcome to the endless-sky-plugins wiki! Here I plan to write about the stuff in
 - [Hauler VII](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-VII)
 - [Maker](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Maker)
 - [Dipper](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Dipper)
+- [Mistmaker](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Mistmaker)
+- [Nightingale](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Nightingale)
