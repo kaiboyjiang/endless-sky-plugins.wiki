@@ -1,22 +1,22 @@
 <table>
   <tr> <td colspan="2"> <img src="https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/refs/heads/main/myplugins/KGS/images/thumbnail/kgs_dipper%402x.png" alt="Dipper thumbnail"> </td> </tr>
   <tr> <td> Class            </td> <td> Light Warship </td> </tr>
-  <tr> <td> Hull Cost        </td> <td> 2M          </td> </tr>
-  <tr> <td> Shipyard Cost    </td> <td> 2.463M      </td> </tr>
-  <tr> <td> Shields          </td> <td> 4200        </td> </tr>
-  <tr> <td> Hull             </td> <td> 1200        </td> </tr>
-  <tr> <td> Required Crew    </td> <td> 7           </td> </tr>
-  <tr> <td> Bunks            </td> <td> 16          </td> </tr>
-  <tr> <td> Mass             </td> <td> 500         </td> </tr>
-  <tr> <td> Drag             </td> <td> 5.6         </td> </tr>
-  <tr> <td> Heat Dissipation </td> <td> 0.62        </td> </tr>
-  <tr> <td> Fuel Capacity    </td> <td> 600         </td> </tr>
-  <tr> <td> Cargo Space      </td> <td> 120         </td> </tr>
-  <tr> <td> Outfit Space     </td> <td> 370         </td> </tr>
-  <tr> <td> Weapon Capacity  </td> <td> 100         </td> </tr>
-  <tr> <td> Engine Capacity  </td> <td> 120         </td> </tr>
-  <tr> <td> Gun Ports        </td> <td> 7           </td> </tr>
-  <tr> <td> Turret Mounts    </td> <td> 0           </td> </tr>
+  <tr> <td> Hull Cost        </td> <td> 2M            </td> </tr>
+  <tr> <td> Shipyard Cost    </td> <td> 2.463M        </td> </tr>
+  <tr> <td> Shields          </td> <td> 4200          </td> </tr>
+  <tr> <td> Hull             </td> <td> 1200          </td> </tr>
+  <tr> <td> Required Crew    </td> <td> 7             </td> </tr>
+  <tr> <td> Bunks            </td> <td> 16            </td> </tr>
+  <tr> <td> Mass             </td> <td> 500           </td> </tr>
+  <tr> <td> Drag             </td> <td> 5.6           </td> </tr>
+  <tr> <td> Heat Dissipation </td> <td> 0.62          </td> </tr>
+  <tr> <td> Fuel Capacity    </td> <td> 600           </td> </tr>
+  <tr> <td> Cargo Space      </td> <td> 120           </td> </tr>
+  <tr> <td> Outfit Space     </td> <td> 370           </td> </tr>
+  <tr> <td> Weapon Capacity  </td> <td> 100           </td> </tr>
+  <tr> <td> Engine Capacity  </td> <td> 120           </td> </tr>
+  <tr> <td> Gun Ports        </td> <td> 7             </td> </tr>
+  <tr> <td> Turret Mounts    </td> <td> 0             </td> </tr>
 </table>
 
 The Dipper is a light warship and freighter cobbled together from two Clipper hulls. Seven gun ports and a spacious cargo hold make it a desirable ship among merchants and pirates in the South.
