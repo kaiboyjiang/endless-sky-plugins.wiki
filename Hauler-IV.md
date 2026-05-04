@@ -85,6 +85,18 @@ Although the Hauler, Hauler II, and Hauler III are more popular, the Hauler IV i
   <tr> <td> Turret mounts free     </td> <td> 0 / 4   </td> </tr>
 </table>
 
+<br>
+
+<table>
+  <tr> <td>                  </td> <td> Energy </td> <td> Heat   </td> </tr>
+  <tr> <td> Idle             </td> <td> 300    </td> <td> 720    </td> </tr>
+  <tr> <td> Moving           </td> <td> -204   </td> <td> 450    </td> </tr>
+  <tr> <td> Firing           </td> <td> -432.6 </td> <td> 832    </td> </tr>
+  <tr> <td> Charging shields </td> <td> -19.2  </td> <td> 0      </td> </tr>
+  <tr> <td> Net change       </td> <td> -355.8 </td> <td> 2002   </td> </tr>
+  <tr> <td> Max              </td> <td> 8800   </td> <td> 2935.5 </td> </tr>
+</table>
+
 </details>
 
 ## Location
@@ -93,6 +105,6 @@ The Hauler IV is available wherever the Hauler III is sold.
 
 ## Trivia
 
-The Hauler IV was available in KGS v1.0.1+.
+The Hauler IV is available in KGS v1.0.1+.
 
 The Hauler IV was the first ship I ever made for KGS. Initial versions were made when I was not very good at using the GIMP, and thus, they had ghost pixels and weird-looking artifacts. Later versions (v2.0.0+) fixed this issue.
