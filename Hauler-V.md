@@ -1,5 +1,5 @@
 <table>
-  <tr> <td colspan="2"> <img src="https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/refs/heads/main/myplugins/KGS/images/thumbnail/kgs_hauler_iv%402x.png" alt="Hauler IV thumbnail"> </td> </tr>
+  <tr> <td colspan="2"> <img src="https://raw.githubusercontent.com/kaiboyjiang/endless-sky-plugins/refs/heads/main/myplugins/KGS/images/thumbnail/kgs_hauler_v%402x.png" alt="Hauler V thumbnail"> </td> </tr>
   <tr> <td> Class            </td> <td> Heavy Freighter </td> </tr>
   <tr> <td> Hull Cost        </td> <td> 5.13M           </td> </tr>
   <tr> <td> Shipyard Cost    </td> <td> 5.651M          </td> </tr>
