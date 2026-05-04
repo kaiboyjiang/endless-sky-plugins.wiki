@@ -94,7 +94,7 @@ Although the Hauler, Hauler II, and Hauler III are more popular, the Hauler IV i
   <tr> <td> Firing           </td> <td> -432.6 </td> <td> 832    </td> </tr>
   <tr> <td> Charging shields </td> <td> -19.2  </td> <td> 0      </td> </tr>
   <tr> <td> Net change       </td> <td> -355.8 </td> <td> 2002   </td> </tr>
-  <tr> <td> Max              </td> <td> 8800   </td> <td> 2935.5 </td> </tr>
+  <tr> <td> Max              </td> <td> 8800   </td> <td> 3322.5 </td> </tr>
 </table>
 
 </details>
