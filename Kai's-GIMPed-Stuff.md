@@ -8,3 +8,4 @@ Welcome to the endless-sky-plugins wiki! Here I plan to write about the stuff in
 - [Dipper](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Dipper)
 - [Mistmaker](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Mistmaker)
 - [Nightingale](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Nightingale)
+- [Sparrowhawk](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Sparrowhawk)
