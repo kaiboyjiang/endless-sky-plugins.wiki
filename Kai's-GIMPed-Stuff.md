@@ -3,3 +3,4 @@ Welcome to the endless-sky-plugins wiki! Here I plan to write about the stuff in
 - [Hauler IV](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-IV)
 - [Hauler V](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-V)
 - [Hauler VI](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-VI)
+- [Hauler VII](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-VII)
