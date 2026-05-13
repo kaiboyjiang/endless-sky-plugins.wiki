@@ -1,4 +1,4 @@
-Welcome to the endless-sky-plugins wiki! Here I plan to write about the stuff inside the KGS plugin.
+I haven't fleshed out this part of the wiki yet. Here I plan to write about the stuff inside the KGS plugin.
 
 - [Hauler IV](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-IV)
 - [Hauler V](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Hauler-V)
