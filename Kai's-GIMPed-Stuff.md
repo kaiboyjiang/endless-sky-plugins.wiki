@@ -9,3 +9,4 @@ Welcome to the endless-sky-plugins wiki! Here I plan to write about the stuff in
 - [Mistmaker](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Mistmaker)
 - [Nightingale](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Nightingale)
 - [Sparrowhawk](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Sparrowhawk)
+- [Eyas](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Eyas)
