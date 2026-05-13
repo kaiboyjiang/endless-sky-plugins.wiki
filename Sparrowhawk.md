@@ -84,13 +84,13 @@ Tarazed's Sparrowhawk-class light warship was made by mashing together their int
 <br>
 
 <table>
-  <tr> <td>                  </td> <td> Energy </td> <td> Heat   </td> </tr>
-  <tr> <td> Idle             </td> <td> 156    </td> <td> 228    </td> </tr>
-  <tr> <td> Moving           </td> <td> -162   </td> <td> 330    </td> </tr>
-  <tr> <td> Firing           </td> <td> -202   </td> <td> 1280   </td> </tr>
-  <tr> <td> Charging shields </td> <td> -19.2  </td> <td> 0      </td> </tr>
-  <tr> <td> Net change       </td> <td> -227.2 </td> <td> 1838   </td> </tr>
-  <tr> <td> Max              </td> <td> 4000   </td> <td> 1881   </td> </tr>
+  <tr> <td>                  </td> <td> Energy </td> <td> Heat </td> </tr>
+  <tr> <td> Idle             </td> <td> 156    </td> <td> 228  </td> </tr>
+  <tr> <td> Moving           </td> <td> -162   </td> <td> 330  </td> </tr>
+  <tr> <td> Firing           </td> <td> -202   </td> <td> 1280 </td> </tr>
+  <tr> <td> Charging shields </td> <td> -19.2  </td> <td> 0    </td> </tr>
+  <tr> <td> Net change       </td> <td> -227.2 </td> <td> 1838 </td> </tr>
+  <tr> <td> Max              </td> <td> 4000   </td> <td> 1881 </td> </tr>
 </table>
 
 </details>
