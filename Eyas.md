@@ -27,27 +27,27 @@ A shortened Kingfisher, the Eyas-class Destroyer is the fastest medium warship i
 <br>
 
 <table>
-  <tr> <th> Guns                             </th> </tr>
-  <tr> <td> Plasma Cannon (2)                </td> </tr>
-  <tr> <th> Turrets                          </th> </tr>
-  <tr> <td> Heavy Anti-Missile Turret        </td> </tr>
-  <tr> <td> Proton Turret                    </td> </tr>
-  <tr> <th> Secondary Weapons                </th> </tr>
-  <tr> <td> Meteor Missile Launcher (2)      </td> </tr>
-  <tr> <th> Ammunition                       </th> </tr>
-  <tr> <td> Meteor Missile (60)              </td> </tr>
-  <tr> <th> Systems                          </th> </tr>
-  <tr> <td> Hyperdrive                       </td> </tr>
-  <tr> <td> Liquid Nitrogen Cooler           </td> </tr>
-  <tr> <td> D41-HY Shield Generator          </td> </tr>
-  <tr> <th> Power                            </th> </tr>
-  <tr> <td> Fission Reactor                  </td> </tr>
-  <tr> <td> LP072a Battery Pack              </td> </tr>
-  <tr> <th> Engines                          </th> </tr>
-  <tr> <td> Impala Plasma Thruster           </td> </tr>
-  <tr> <td> Chipmunk Plasma Thruster         </td> </tr>
-  <tr> <td> Impala Plasma Steering           </td> </tr>
-  <tr> <td> Chipmunk Plasma Steering         </td> </tr>
+  <tr> <th> Guns                        </th> </tr>
+  <tr> <td> Plasma Cannon (2)           </td> </tr>
+  <tr> <th> Turrets                     </th> </tr>
+  <tr> <td> Heavy Anti-Missile Turret   </td> </tr>
+  <tr> <td> Proton Turret               </td> </tr>
+  <tr> <th> Secondary Weapons           </th> </tr>
+  <tr> <td> Meteor Missile Launcher (2) </td> </tr>
+  <tr> <th> Ammunition                  </th> </tr>
+  <tr> <td> Meteor Missile (60)         </td> </tr>
+  <tr> <th> Systems                     </th> </tr>
+  <tr> <td> Hyperdrive                  </td> </tr>
+  <tr> <td> Liquid Nitrogen Cooler      </td> </tr>
+  <tr> <td> D41-HY Shield Generator     </td> </tr>
+  <tr> <th> Power                       </th> </tr>
+  <tr> <td> Fission Reactor             </td> </tr>
+  <tr> <td> LP072a Battery Pack         </td> </tr>
+  <tr> <th> Engines                     </th> </tr>
+  <tr> <td> Impala Plasma Thruster      </td> </tr>
+  <tr> <td> Chipmunk Plasma Thruster    </td> </tr>
+  <tr> <td> Impala Plasma Steering      </td> </tr>
+  <tr> <td> Chipmunk Plasma Steering    </td> </tr>
 </table>
 
 </details>
