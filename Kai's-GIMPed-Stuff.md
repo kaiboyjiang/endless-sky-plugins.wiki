@@ -12,3 +12,4 @@ I haven't fleshed out this part of the wiki yet. Here I plan to write about the 
 - [Eyas](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Eyas)
 - [Eyrie](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Eyrie)
 - [Stormmaker](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Stormmaker)
+- [Kingfisher](https://github.com/kaiboyjiang/endless-sky-plugins/wiki/Kingfisher)
