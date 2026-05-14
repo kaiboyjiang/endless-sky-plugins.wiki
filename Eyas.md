@@ -48,6 +48,8 @@ A shortened Kingfisher, the Eyas-class Destroyer is the fastest medium warship i
   <tr> <td> Chipmunk Plasma Thruster    </td> </tr>
   <tr> <td> Impala Plasma Steering      </td> </tr>
   <tr> <td> Chipmunk Plasma Steering    </td> </tr>
+  <tr> <th> Hand to Hand                </th> </tr>
+  <tr> <td> Laser Rifle (8)             </td> </tr>
 </table>
 
 </details>
